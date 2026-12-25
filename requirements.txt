@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.8,<1.11
+matplotlib
+seaborn
+streamlit>=1.57

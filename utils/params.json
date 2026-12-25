@@ -1,0 +1,57 @@
+{
+    "AccountWeeks": {
+        "type": "continuous",
+        "mean": 101.06480648064806,
+        "std": 39.822105928595604,
+        "min": 1.0,
+        "max": 243.0
+    },
+    "ContractRenewal": {
+        "type": "binary",
+        "p": 0.903090309030903
+    },
+    "DataPlan": {
+        "type": "binary",
+        "p": 0.27662766276627665
+    },
+    "DataUsage": {
+        "type": "bimodal",
+        "mean": 1.7903355263157894,
+        "std": 1.3446819469429265,
+        "min": 0.0,
+        "max": 5.4
+    },
+    "CustServCalls": {
+        "type": "poisson",
+        "lambda": 1.5628562856285628,
+        "max": 9.0
+    },
+    "DayMins": {
+        "type": "continuous",
+        "mean": 179.77509750975094,
+        "std": 54.46738920237137,
+        "min": 0.0,
+        "max": 350.8
+    },
+    "DayCalls": {
+        "type": "continuous",
+        "mean": 100.43564356435644,
+        "std": 20.069084207300897,
+        "min": 0.0,
+        "max": 165.0
+    },
+    "MonthlyCharge": {
+        "type": "continuous",
+        "mean": 56.3051605160516,
+        "std": 16.42603169297468,
+        "min": 14.0,
+        "max": 111.3
+    },
+    "OverageFee": {
+        "type": "continuous",
+        "mean": 10.051488148814881,
+        "std": 2.5357119078448953,
+        "min": 0.0,
+        "max": 18.19
+    }
+}
